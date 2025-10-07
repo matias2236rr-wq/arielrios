@@ -1,0 +1,40 @@
+/* Fondo de imagen en el header */
+#main-header {
+  
+  background-size: cover;
+  background-position: center;
+}
+
+/* Fondo de color en nav y footer */
+nav {
+  background-color: #ff0000;
+}
+
+#main-footer {
+  background-color: #303030;
+}
+
+/* Estilos generales */
+body {
+  background-color: #00ffdd;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Cajas configuradas */
+img {
+  box-shadow: 0 4px 8px rgb(0, 247, 255);
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* Clases personalizadas */
+.titulo-principal {
+  color: #007bff;
+  text-transform: uppercase;
+}
+
+.parrafo-enfasis {
+  font-weight: bold;
+  color: #444;
+}
